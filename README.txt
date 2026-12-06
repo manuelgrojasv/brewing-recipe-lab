@@ -1,0 +1,4 @@
+BREWING RECIPE LAB V3.1
+Abre index.html en un navegador de escritorio para probarlo. Para instalar como PWA, publica todos los archivos de esta carpeta en un sitio HTTPS (por ejemplo GitHub Pages). En Safari iPhone/iPad abre la URL, Compartir > Añadir a pantalla de inicio. Abre una vez conectado para almacenar los archivos offline. Historial local por dispositivo; exporta respaldos JSON para transferirlos. No requiere dependencias ni API. Para prueba local en Mac: python3 -m http.server 8000 desde esta carpeta y abre http://localhost:8000. Las dosis minerales y equivalencias de molino son experimentales, no calibradas; verifica los factores del fabricante. Cronómetro visual, no garantiza avisos en segundo plano. No se ha probado en dispositivos iOS reales.
+
+V3.2: rediseño editorial, CSS externo, navegación por módulos y campos condicionales.

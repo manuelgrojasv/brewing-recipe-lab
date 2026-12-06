@@ -1,0 +1,1 @@
+{"name": "Brewing Recipe Lab", "short_name": "Brew Lab", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f1f0eb", "theme_color": "#171717", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
