@@ -1,5 +1,5 @@
 # Brewing Recipe Lab
-**V4.1.5 · Blue Edition**
+**V4.1.5**
 
 Una app para preparar café filtrado, seguir los vertidos con un cronómetro y guardar lo que te funcionó en taza.
 
